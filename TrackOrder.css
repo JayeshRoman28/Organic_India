@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+}
+
+#navbar {
+    display: none;
+}
+
+#header {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#header div {
+    width: 24%;
+}
+
+#header div img {
+
+    width: 100%;
+}
+
+#icon {
+    width: 50% !important;
+}
+#img{
+    width: 100%;
+}
+
+
+#OrderTrack{
+    background-color:hsl(0, 26%, 96%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+}
+#TButton{
+
+    background-color: green;
+    color: white;
+    padding: 10px;
+    text-align: right;
+    
+}
+#footer {
+    background-image: url(/organic_india_img/FooterBackImg.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 933px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#logofooter {
+    width: 70%;
+}
+
+#logoIMG {
+    margin: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+#SUB {
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+
+#Email {
+    padding: 10px;
+    background-color: white;
+    color: white;
+}
+
+#COPY {
+    width: 100%;
+    background-color: #e2bb53;
+    color: white;
+    text-align: center;
+    padding-bottom: 25px;
+
+
+}
+
+#FooterInfo,
+#FooterLetter {
+    color: white;
+
+}
+
+@media only screen and (min-width:768px) {
+
+#FooterInfo,
+#FooterLetter {
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+#logofooter {
+    width: 40%;
+}
+
+}
+
+@media only screen and (min-width:1024px) {
+
+
+#header {
+    width: 100%;
+}
+
+#header div img {
+    margin-left: 35px;
+    width: 30%;
+}
+
+
+
+#menu {
+    display: flex;
+    justify-content: left;
+}
+
+#icon {
+    margin-right: 20px;
+    text-align: left;
+    width: 10%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+#FooterInfo,
+#FooterLetter {
+    width: 18%;
+    
+
+}
+#FooterInfo{
+    margin: 30px;
+}
+#logofooter{
+    width: 30%;
+    text-align: left;
+    
+}
+#footer {
+
+    height: 450px;
+    
+
+
+
+}
+#COPY {
+    width: 100%;
+    height: 18%;
+    background-color: #e2bb53;
+    color: white;
+    text-align: center;
+    padding-bottom: 25px;
+
+
+}
+
+}
+
+
+

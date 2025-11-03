@@ -1,0 +1,613 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+}
+
+#navbar {
+    display: none;
+}
+
+#header {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#header div {
+    width: 24%;
+}
+
+#header div img {
+
+    width: 100%;
+}
+
+#icon {
+    width: 50% !important;
+}
+
+#menu {
+    text-align: right;
+}
+
+#Herosection {
+    width: 100%;
+}
+
+#Herosection div {
+    width: 100%;
+}
+
+#Herosection div img {
+    width: 100%;
+}
+
+#card,
+#ImmunityBoosters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 50px 0px;
+    text-align: center;
+
+}
+
+#unique {
+    width: 100%;
+    text-align: center;
+}
+
+.card-item {
+    width: 30%;
+    text-align: center;
+}
+
+.card-item img {
+    width: 100%;
+}
+
+.ImmunityBoosters #unique {
+    width: 100%;
+    text-align: center;
+}
+
+.Booster-item {
+    width: 100%;
+    text-align: center;
+    margin: 10px;
+}
+
+.Booster-item img {
+    width: 100%;
+
+}
+
+.Booster-item button {
+    background-color: green;
+    color: white;
+}
+
+#Videos {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+#Videos div {
+    width: 100%;
+}
+
+#Videos div video {
+    width: 100%;
+}
+
+#TrendingNow {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 50px 0px;
+    width: 100%;
+}
+
+
+#TrendingDiv {
+    width: 100%;
+    text-align: center;
+
+}
+
+.Tranding {
+    width: 100%;
+    text-align: center;
+}
+
+.Tranding img {
+    width: 100%;
+    text-align: center;
+}
+
+.Tranding button {
+    background-color: green;
+    color: white;
+    margin: 20Px;
+}
+
+#tulsi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.tulsi-item {
+    width: 100%;
+}
+
+.tulsi-item img {
+    width: 90%;
+}
+
+.tulsi-item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+#tulsi-uniq {
+    width: 100%;
+}
+
+.tulsi-img {
+    width: 20%;
+}
+
+.tulsi-img img {
+    width: 100%;
+}
+
+.tulsi-txt {
+
+    width: 75%;
+}
+
+#SHOPNOW {
+    text-align: left;
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+
+#HealthLiving {
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+
+}
+
+#HEALTHYCONSCIOUSLIVING {
+    text-align: left;
+    margin: 20px;
+}
+
+#Info {
+    margin: 20px;
+}
+
+#HSHOPNOW {
+    background-color: orange;
+    padding: 10px;
+}
+
+.HVideo {
+    width: 100%;
+}
+
+.HVideo video {
+    width: 100%;
+
+}
+
+#review {
+
+    background-image: url(/organic_india_img/reviewbackimg.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.CheckIMG {
+
+    margin-top: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+.CheckIMG img {
+    margin: 10px;
+    text-align: center;
+    width: 90%;
+}
+
+#DibInfo {
+    text-align: left;
+    margin: 10px;
+
+}
+
+#HeadingDia {
+    text-align: left;
+    margin: 10px;
+}
+
+#DiaSHOPNOW {
+    margin: 15px;
+    background-color: black;
+    color: white;
+    text-align: left;
+    padding: 10px;
+}
+
+#RecentHead {
+    margin: 10px;
+    text-align: center;
+}
+
+#RecentIMG {
+    width: 100%;
+}
+
+#RecentIMG img {
+    width: 100%;
+    margin: 10px;
+    text-align: center;
+}
+
+#RecentInfo {
+    text-align: left;
+    margin: 10px;
+}
+
+#READ {
+
+    background-color: orange;
+    color: white;
+    text-align: left;
+    padding: 10px;
+}
+
+#footer {
+    background-image: url(/organic_india_img/FooterBackImg.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 933px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+
+
+}
+
+#logofooter {
+    width: 100%;
+}
+
+#logoIMG {
+    margin: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+#SUB {
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+
+#Email {
+    padding: 10px;
+    background-color: white;
+    color: white;
+}
+
+#COPY {
+    width: 100%;
+    background-color: #e2bb53;
+    color: white;
+    text-align: center;
+    padding-bottom: 25px;
+
+
+}
+
+#FooterInfo,
+#FooterLetter {
+    color: white;
+
+}
+
+
+
+@media only screen and (min-width:768px) {
+
+
+    .Booster-item {
+        width: 30%;
+
+    }
+
+    #Videos {
+
+        width: 100%;
+
+    }
+
+    #Videos div {
+        width: 30%;
+    }
+
+    .Tranding {
+        width: 30%;
+
+    }
+
+    .tulsi-item {
+        width: 40%;
+    }
+
+    #clippy {
+        clip-path: polygon(14% 1%, 80% 2%, 83% 100%, 12% 100%);
+    }
+}
+
+#HEALTHYCONSCIOUSLIVING {
+
+    width: 45%;
+}
+
+.HVideo {
+    width: 45%;
+}
+
+
+.CheckIMG img {
+    margin-right: 20px;
+    text-align: left;
+    width: 80%;
+}
+
+#RecentBlogs {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+#RecentIMG {
+
+    width: 48%;
+}
+
+#RecentHead {
+    margin: 10px;
+    width: 100%;
+
+}
+
+#RecentIMG img {
+    width: 100%;
+    margin: 10px;
+
+}
+
+
+#logoIMG {
+
+    width: 30%;
+
+}
+
+#FooterInfo,
+#FooterLetter {
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+
+@media only screen and (min-width:1024px) {
+
+
+#header {
+    width: 100%;
+}
+
+#header div img {
+    margin-left: 35px;
+    width: 30%;
+}
+
+#navbar {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+#menu {
+    display: none;
+}
+
+#icon {
+    margin-right: 20px;
+    text-align: right;
+    width: 10%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+#navbar nav {
+    display: flex;           
+    gap: 20px;               
+    justify-content: center; 
+}
+
+#navbar a {
+    text-decoration: none;
+    color: black;           
+    font-weight: 500;
+}
+#card{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      margin-left: 10%;
+    width: 80%;
+}
+.card-item {
+    width: 23%;
+    margin: 10px;
+}
+
+
+.Booster-item {
+    width: 15%;
+    
+}
+
+ #Videos div {
+        width: 15%;
+    }
+
+.Tranding {
+    width:20%;
+    margin-top: 50px;
+    
+    
+}
+
+#TrendingNow {
+    margin-left: 10%;
+    
+    width: 80%;
+}
+
+.tulsi-item {
+        width: 40%;
+    }
+.tulsi-item img {
+        width: 100%;
+    }
+
+
+    #SHOPNOW {
+    
+    padding:0px;
+}
+
+#HEALTHYCONSCIOUSLIVING {
+
+    width: 45%;
+    margin-top: 20px;
+}
+.HVideo {
+    width: 35%;
+    margin-top: 20px;
+}
+
+#review {
+
+    
+    color: white;
+
+
+
+}
+
+#CheckDiabets {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.CheckIMG {
+    width: 45%;
+    text-align: center;
+}
+
+.CheckIMG img {
+    width: 80%;
+    border-radius: 8px; /* optional */
+}
+
+#DibInfo {
+    width: 45%;
+    text-align: left;
+    padding: 40px;
+
+}
+#DiaSHOPNOW{
+    margin-top: 100px;
+}
+#RecentIMG {
+
+    width: 30%;
+    margin: 20px;
+}
+
+#RecentIMG img {
+    width: 80%;
+    margin: 10px;
+
+}
+#FooterInfo,
+#FooterLetter {
+    width: 18%;
+    
+
+}
+#FooterInfo{
+    margin: 30px;
+}
+#logofooter{
+    width: 30%;
+    text-align: left;
+    
+}
+#footer {
+
+    height: 450px;
+    
+
+
+
+}
+#COPY {
+    width: 100%;
+    height: 18%;
+    background-color: #e2bb53;
+    color: white;
+    text-align: center;
+    padding-bottom: 25px;
+
+
+}
+
+}
